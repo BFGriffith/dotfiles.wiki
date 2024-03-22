@@ -1,0 +1,6 @@
+# `.dotfiles` 📋
+* In Unix‑like operating‑systems, any file or folder that starts with a dot character (for example, `/home/user/.config`), commonly called a “dot file” or `dotfile`, is typically treated by operating‑systems as hidden꞉ that is, the `ls` command does not display them unless the `-a` or `-A` flags (`ls -a` or `ls -A`) are used. In most command‑line shells, wildcards will not match files with names that start with `.` unless the wildcard itself starts with an explicit `.`
+* `dotfiles` are typically NOT truly a security mechanism because access to them is not inherently or automatically restricted; typically, they’re “hidden” by most operating‑systems, but a primary intent for this is arguably to simply not overly “clutter” the display of the contents of directory listings with files the user may not have directly created or may not wish to casually visually display…
+* press `Ctrl`＋`H` (Windows／Linux) or `⌘`＋`Shift`＋`.` (MacOS) to show hidden files 🔎
+## History 🔙
+> A convention arose of using “dotfiles” in the user’s home directory to store per‑user configurations or informational text. Early uses of this were the well‑known dotfiles꞉ `.profile`, `.login`, and `.cshrc`, which are configuration files for the `Bourne` shell＆`C` shell＋shells compatible with them, in addition to `.plan` or `.project`, both used by the `finger`＆`name` commands…
