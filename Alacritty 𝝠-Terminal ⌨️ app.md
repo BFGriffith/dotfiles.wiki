@@ -22,5 +22,5 @@ Besides Alacritty’s primary functionalities as a powerful but “minimalist”
 * [A talk about Alacritty at the Rust Meetup꞉ January 2017](https://www.youtube.com/watch?v=qHOdYO3WUTk) January 19, 2017
 * [Alacritty Lands Scrollback, Publishes Benchmarks](https://jwilm.io/blog/alacritty-lands-scrollback/) September 17, 2018
 ---
-#### ⚙️ EXAMPLE CONFIGURATIONS꞉
+#### ⚙️ EXAMPLE CONFIGURATIONS꞉
 > While its [configuration instructions](https://alacritty.org/config-alacritty.html)＆documentation are relatively thorough, [Alacritty intentionally does NOT include any authoritative or automatically-generated “default” `alacritty.toml` configuration file](https://github.com/alacritty/alacritty/issues/6999); indeed, the application can actually function just fine without any optional configurations or even with a blank configuration file, but please feel free to copy whatever settings you may find useful or idiosyncratically preferable from the [example `alacritty.toml`](https://raw.githubusercontent.com/BFGriffith/dotfiles/primoris/alacritty/alacritty.toml) file conveniently provided in this repository!
